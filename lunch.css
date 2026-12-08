@@ -1,0 +1,767 @@
+/* ===== Страница «Собрать ланч» ===== */
+.menu-main {
+    max-width: none;
+    width: 100%;
+    padding: 0 40px;
+}
+
+.menu-section h2 {
+    margin: 30px 0 20px;
+}
+
+/* section > div: сетка 3 колонки */
+.dishes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    padding: 20px 0;
+}
+
+/* section > div > div: карточка блюда */
+.dish-card {
+    display: flex;
+    flex-direction: column;
+    padding: 30px 40px;
+    border: 2px solid transparent;
+    border-radius: 35px;
+    background-color: white;
+    cursor: pointer;
+    filter: drop-shadow(17px 19px 24px rgba(0, 0, 0, 0.13));
+    transition: border-color 0.2s ease;
+}
+
+.dish-card:hover {
+    border: 2px solid tomato;
+}
+
+.dish-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 35px;
+    margin-bottom: 15px;
+}
+
+.dish-price {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 10px 0 5px;
+}
+
+.dish-name {
+    font-size: 18px;
+    font-weight: 600;
+    flex-grow: 1; /* вес и кнопка на одном уровне при названии в 2 строки */
+}
+
+.dish-weight {
+    color: gray;
+    font-size: 14px;
+}
+
+.dish-card button {
+    margin-top: 10px;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 10px;
+    background-color: #f1eee9;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* контекстный селектор: кнопка меняет цвет при наведении на карточку */
+.dish-card:hover button {
+    background-color: tomato;
+    color: white;
+}
+
+/* ===== Адаптивность ===== */
+@media (max-width: 800px) {
+    .dishes-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .menu-main {
+        padding: 0 15px;
+    }
+
+    .menu-section h2 {
+        text-align: center;
+    }
+
+    .dishes-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===== Форма заказа (лабораторная 3) ===== */
+.order-section {
+    margin: 40px 0;
+    padding: 20px 40px;
+}
+
+.order-section h2 {
+    margin-bottom: 30px;
+}
+
+.order-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 40px;
+    border-radius: 35px;
+    background: white;
+    filter: drop-shadow(17px 19px 24px rgba(0, 0, 0, 0.13));
+}
+
+.form-block {
+    flex: 1 1 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-block h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #444444;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group input[type="time"],
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 10px 15px;
+    border: 1px solid #cccccc;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: tomato;
+}
+
+.checkbox-group,
+.radio-group {
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+.checkbox-group label,
+.radio-group label {
+    font-weight: 400;
+    cursor: pointer;
+}
+
+fieldset.form-group {
+    padding: 15px;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+}
+
+fieldset.form-group legend {
+    padding: 0 5px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #444444;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    width: 100%;
+    padding-top: 20px;
+    border-top: 1px solid #eeeeee;
+}
+
+.form-actions button {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 10px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-reset {
+    background-color: #f1eee9;
+    color: #333333;
+}
+
+.btn-reset:hover {
+    background-color: #dddddd;
+}
+
+.btn-submit {
+    background-color: black;
+    color: white;
+}
+
+.btn-submit:hover {
+    background-color: tomato;
+}
+
+@media (max-width: 800px) {
+    .order-form {
+        padding: 20px;
+    }
+
+    .form-block {
+        flex: 1 1 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .order-section {
+        padding: 20px 15px;
+    }
+
+    .order-section h2 {
+        text-align: center;
+    }
+}
+
+/* ===== Выбранное блюдо и блок «Ваш заказ» (лабораторная 4) ===== */
+.dish-card.selected {
+    border: 2px solid tomato;
+}
+
+#order-items {
+    padding-bottom: 15px;
+    border-bottom: 1px dashed #cccccc;
+}
+
+.order-empty {
+    color: gray;
+    font-style: italic;
+}
+
+.order-category {
+    margin-bottom: 10px;
+}
+
+.order-category h4 {
+    font-size: 15px;
+    color: #555555;
+}
+
+.order-category p {
+    margin-bottom: 0;
+    font-size: 14px;
+}
+
+#order-total {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+/* ===== Фильтры (лабораторная 5) ===== */
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.filter-btn {
+    padding: 8px 16px;
+    border: 1px solid #dddddd;
+    border-radius: 20px;
+    background-color: #f1eee9;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    color: #444444;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.filter-btn:hover {
+    background-color: #dddddd;
+}
+
+.filter-btn.active {
+    border-color: tomato;
+    background-color: tomato;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    .filters {
+        justify-content: center;
+    }
+}
+
+/* ===== Варианты ланча (лабораторная 6) ===== */
+.combos-section {
+    margin: 40px 0 0;
+    padding: 20px 40px;
+}
+
+/* блок вариантов: grid, 3 колонки */
+.combos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* блок одного варианта: flex */
+.combo-card {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px;
+    border-radius: 20px;
+    background: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* блок одного блюда: flex, ось сверху вниз */
+.combo-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 45%;
+    text-align: center;
+}
+
+.combo-item img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.combo-item img:hover {
+    transform: translateY(-10px) scale(1.05);
+}
+
+.combo-item p {
+    margin: 5px 0 0;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* десерты — отдельный блок, шрифт на 2 пункта меньше подписи */
+.dessert-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.dessert-info img {
+    width: 150px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.dessert-info img:hover {
+    transform: translateY(-10px) scale(1.05);
+}
+
+.dessert-info p {
+    margin: 5px 0 0;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.dessert-info .dessert-note {
+    font-size: 14px;
+    font-weight: 400;
+    color: gray;
+}
+
+/* ===== Уведомление ===== */
+.notification-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.notification-box {
+    padding: 30px 50px;
+    border-radius: 15px;
+    background: white;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.notification-box p {
+    margin-bottom: 20px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #333333;
+}
+
+.notif-ok {
+    padding: 10px 30px;
+    border: 1px solid #333333;
+    border-radius: 10px;
+    background: #333333;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.notif-ok:hover {
+    background: white;
+    color: #333333;
+}
+
+@media (max-width: 800px) {
+    .combos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .combos-section {
+        padding: 20px 15px;
+    }
+
+    .combos-section h2 {
+        text-align: center;
+    }
+
+    .combos-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===== Ошибка загрузки меню (лабораторная 7) ===== */
+.load-error {
+    margin: 20px 0;
+    padding: 15px 20px;
+    border: 1px solid tomato;
+    border-radius: 10px;
+    color: tomato;
+    font-weight: 600;
+}
+
+/* ===== Панель оформления заказа (лабораторная 8) ===== */
+.checkout-panel {
+    position: sticky;
+    bottom: 0;
+    z-index: 10;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin: 20px 40px 0;
+    padding: 15px 30px;
+    border-radius: 20px 20px 0 0;
+    background: white;
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.checkout-panel[hidden] {
+    display: none;
+}
+
+.checkout-total {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.checkout-link {
+    padding: 12px 30px;
+    border-radius: 10px;
+    background: black;
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.checkout-link:hover {
+    background: tomato;
+}
+
+/* ссылка недоступна, пока ланч не собран */
+.checkout-link.disabled {
+    background: #cccccc;
+    color: #666666;
+    cursor: not-allowed;
+}
+
+/* ===== Страница «Оформить заказ» ===== */
+.order-empty-message a {
+    color: tomato;
+    font-weight: 600;
+}
+
+@media (max-width: 600px) {
+    .checkout-panel {
+        justify-content: center;
+        margin: 20px 0 0;
+        text-align: center;
+    }
+}
+
+/* ===== Страница «Заказы» (лабораторная 9) ===== */
+.orders-main {
+    max-width: 1100px;
+    width: 100%;
+}
+
+.orders-table-wrap {
+    overflow-x: auto;
+}
+
+.orders-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.orders-table th,
+.orders-table td {
+    padding: 14px 12px;
+    border: none;
+    border-bottom: 1px solid #dddddd;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 15px;
+}
+
+.orders-table th {
+    background: none;
+    color: #333333;
+    font-weight: 700;
+    border-top: 1px solid #dddddd;
+}
+
+.orders-table tbody tr:nth-child(even) {
+    background: none;
+}
+
+/* состав заказа — по левому краю */
+.orders-table td:nth-child(3),
+.orders-table th:nth-child(3) {
+    text-align: left;
+}
+
+.actions-cell {
+    white-space: nowrap;
+}
+
+.action-btn {
+    padding: 4px 6px;
+    border: none;
+    background: none;
+    color: #333333;
+    font-size: 18px;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.action-btn:hover {
+    color: tomato;
+}
+
+.orders-message a {
+    color: tomato;
+    font-weight: 600;
+}
+
+/* ===== Модальные окна ===== */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 900;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.modal {
+    display: flex;
+    flex-direction: column;
+    width: 640px;
+    max-width: 100%;
+    max-height: 100%;
+    padding: 20px 30px;
+    border-radius: 15px;
+    background: white;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #dddddd;
+}
+
+.modal-header h3 {
+    font-size: 20px;
+}
+
+.modal-close {
+    border: none;
+    background: none;
+    font-size: 28px;
+    line-height: 1;
+    color: #333333;
+    cursor: pointer;
+}
+
+.modal-close:hover {
+    color: tomato;
+}
+
+.modal-body {
+    overflow-y: auto;
+    padding: 15px 0;
+}
+
+.modal-body h4 {
+    margin: 15px 0 8px;
+    font-size: 16px;
+}
+
+.modal-body p {
+    margin-bottom: 8px;
+}
+
+.modal-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
+.modal-row input[type="text"],
+.modal-row input[type="email"],
+.modal-row input[type="tel"],
+.modal-row input[type="time"],
+.modal-form textarea {
+    width: 100%;
+    padding: 6px 10px;
+    border: 1px solid #333333;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+}
+
+.modal-radio-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.modal-total {
+    margin-top: 12px;
+    font-weight: 700;
+}
+
+.modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    padding-top: 15px;
+    border-top: 1px solid #dddddd;
+}
+
+.modal-btn {
+    padding: 10px 28px;
+    border: none;
+    border-radius: 10px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.modal-btn:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.modal-btn-light {
+    background: #f1eee9;
+    color: #333333;
+}
+
+.modal-btn-light:hover {
+    background: #dddddd;
+}
+
+.modal-btn-primary {
+    background: black;
+    color: white;
+}
+
+.modal-btn-primary:hover {
+    background: #333333;
+}
+
+.modal-btn-danger {
+    background: tomato;
+    color: white;
+}
+
+.modal-btn-danger:hover {
+    background: #e0533a;
+}
+
+@media (max-width: 600px) {
+    .modal {
+        padding: 15px;
+    }
+
+    .modal-row {
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+
+    .orders-table th,
+    .orders-table td {
+        padding: 8px 6px;
+        font-size: 13px;
+    }
+}
