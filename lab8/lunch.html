@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Собрать ланч | Бизнес-ланчи с доставкой</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="lunch.css">
+</head>
+<body>
+    <header>
+        <h1>Собрать ланч</h1>
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="lunch.html" class="active">Собрать ланч</a>
+            <a href="order.html">Оформить заказ</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+    </header>
+
+    <main class="menu-main">
+        <section class="menu-section" id="section-soup">
+            <h2>Супы</h2>
+            <div class="filters">
+                <button type="button" class="filter-btn" data-kind="fish">Рыбный</button>
+                <button type="button" class="filter-btn" data-kind="meat">Мясной</button>
+                <button type="button" class="filter-btn" data-kind="veg">Вегетарианский</button>
+            </div>
+            <div class="dishes-grid" id="grid-soup">
+            </div>
+        </section>
+        <section class="menu-section" id="section-main">
+            <h2>Главные блюда</h2>
+            <div class="filters">
+                <button type="button" class="filter-btn" data-kind="fish">Рыбное</button>
+                <button type="button" class="filter-btn" data-kind="meat">Мясное</button>
+                <button type="button" class="filter-btn" data-kind="veg">Вегетарианское</button>
+            </div>
+            <div class="dishes-grid" id="grid-main">
+            </div>
+        </section>
+        <section class="menu-section" id="section-salad">
+            <h2>Салаты и стартеры</h2>
+            <div class="filters">
+                <button type="button" class="filter-btn" data-kind="fish">Рыбный</button>
+                <button type="button" class="filter-btn" data-kind="meat">Мясной</button>
+                <button type="button" class="filter-btn" data-kind="veg">Вегетарианский</button>
+            </div>
+            <div class="dishes-grid" id="grid-salad">
+            </div>
+        </section>
+        <section class="menu-section" id="section-drink">
+            <h2>Напитки</h2>
+            <div class="filters">
+                <button type="button" class="filter-btn" data-kind="cold">Холодный</button>
+                <button type="button" class="filter-btn" data-kind="hot">Горячий</button>
+            </div>
+            <div class="dishes-grid" id="grid-drink">
+            </div>
+        </section>
+        <section class="menu-section" id="section-dessert">
+            <h2>Десерты</h2>
+            <div class="filters">
+                <button type="button" class="filter-btn" data-kind="small">Маленькая порция</button>
+                <button type="button" class="filter-btn" data-kind="medium">Средняя порция</button>
+                <button type="button" class="filter-btn" data-kind="large">Большая порция</button>
+            </div>
+            <div class="dishes-grid" id="grid-dessert">
+            </div>
+        </section>
+    </main>
+
+    <section class="combos-section">
+        <h2>Доступные варианты ланча</h2>
+        <div class="combos-grid">
+            <div class="combo-card" title="Вариант 1">
+                <div class="combo-item">
+                    <img src="https://images.unsplash.com/photo-1603105037880-880cd4edfb0d?q=80&w=400&auto=format&fit=crop" alt="Суп">
+                    <p>Суп</p>
+                </div>
+                <div class="combo-item">
+                    <img src="https://images.unsplash.com/photo-1626844131082-256783844137?q=80&w=400&auto=format&fit=crop" alt="Главное блюдо">
+                    <p>Главное блюдо</p>
+                </div>
+                <div class="combo-item">
+                    <img src="https://images.unsplash.com/photo-1550304943-4f24f54ddde9?q=80&w=400&auto=format&fit=crop" alt="Салат">
+                    <p>Салат</p>
+                </div>
+                <div class="combo-item">
+                    <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?q=80&w=400&auto=format&fit=crop" alt="Напиток">
+                    <p>Напиток</p>
+                </div>
+            </div>
+            <div class="combo-card" title="Вариант 2">
+                <div class="combo-item">
+                    <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?q=80&w=400&auto=format&fit=crop" alt="Суп">
+                    <p>Суп</p>
+                </div>
+                <div class="combo-item">
+                    <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?q=80&w=400&auto=format&fit=crop" alt="Главное блюдо">
+                    <p>Главное блюдо</p>
+                </div>
+                <div class="combo-item">
+                    <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?q=80&w=400&auto=format&fit=crop" alt="Напиток">
+                    <p>Напиток</p>
+                </div>
+            </div>
+            <div class="combo-card" title="Вариант 3">
+                <div class="combo-item">
+                    <img src="https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?q=80&w=400&auto=format&fit=crop" alt="Суп">
+                    <p>Суп</p>
+                </div>
+                <div class="combo-item">
+                    <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?q=80&w=400&auto=format&fit=crop" alt="Салат">
+                    <p>Салат</p>
+                </div>
+                <div class="combo-item">
+                    <img src="https://images.unsplash.com/photo-1499638673689-79a0b5115d87?q=80&w=400&auto=format&fit=crop" alt="Напиток">
+                    <p>Напиток</p>
+                </div>
+            </div>
+            <div class="combo-card" title="Вариант 4">
+                <div class="combo-item">
+                    <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?q=80&w=400&auto=format&fit=crop" alt="Главное блюдо">
+                    <p>Главное блюдо</p>
+                </div>
+                <div class="combo-item">
+                    <img src="https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?q=80&w=400&auto=format&fit=crop" alt="Салат">
+                    <p>Салат</p>
+                </div>
+                <div class="combo-item">
+                    <img src="https://images.unsplash.com/photo-1610889556528-9a770e32642f?q=80&w=400&auto=format&fit=crop" alt="Напиток">
+                    <p>Напиток</p>
+                </div>
+            </div>
+            <div class="combo-card" title="Вариант 5">
+                <div class="combo-item">
+                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=400&auto=format&fit=crop" alt="Главное блюдо">
+                    <p>Главное блюдо</p>
+                </div>
+                <div class="combo-item">
+                    <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?q=80&w=400&auto=format&fit=crop" alt="Напиток">
+                    <p>Напиток</p>
+                </div>
+            </div>
+        </div>
+        <div class="dessert-info">
+            <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?q=80&w=400&auto=format&fit=crop" alt="Десерт">
+            <p>Десерт</p>
+            <p class="dessert-note">Можно добавить к любому варианту</p>
+        </div>
+    </section>
+
+    <!-- Панель оформления заказа (лабораторная 8) -->
+    <div class="checkout-panel" id="checkout-panel" hidden>
+        <p class="checkout-total">Стоимость заказа: <span id="panel-total">0 ₽</span></p>
+        <a href="order.html" class="checkout-link" id="checkout-link">Перейти к оформлению</a>
+    </div>
+
+    <footer id="contacts">
+        <p>Телефон: <a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+        <p>Email: <a href="mailto:order@lunch-delivery.ru">order@lunch-delivery.ru</a></p>
+        <p>Адрес: г. Москва, ул. Пушкина, д. 10</p>
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/render.js"></script>
+    <script src="js/filter.js"></script>
+    <script src="js/combo.js"></script>
+    <script src="js/lunch.js"></script>
+</body>
+</html>
