@@ -1,7 +1,7 @@
 'use strict';
 
-// Адрес API с блюдами (эмулятор API курса, см. документацию api-docs)
-const API_URL = 'https://api.rozetkaimg.me/labs/api/dishes';
+// Сервер API (эмулятор API курса, см. документацию api-docs)
+const API_BASE = 'https://api.rozetkaimg.me';
 
 // Массив блюд заполняется данными с сервера
 let dishes = [];
@@ -11,9 +11,30 @@ const CATEGORY_ALIASES = {
     'main-course': 'main'
 };
 
+// Если сервер не отвечает, запросы обрабатывает запасной режим (js/local-api.js).
+// Признак запоминается до закрытия вкладки, чтобы не ждать сервер при каждом запросе.
+let useLocalApi = sessionStorage.getItem('useLocalApi') === '1';
+
+async function apiFetch(endpoint, options = {}) {
+    if (!useLocalApi) {
+        try {
+            const response = await fetch(API_BASE + endpoint, { ...options, signal: AbortSignal.timeout(4000) });
+            if (response.status < 500) {
+                return response;
+            }
+        } catch (error) {
+            console.warn(error);
+        }
+        useLocalApi = true;
+        sessionStorage.setItem('useLocalApi', '1');
+        console.warn('Сервер API недоступен — включён запасной режим');
+    }
+    return localApi(endpoint, options);
+}
+
 // Загрузка блюд с сервера через fetch
 async function loadDishes() {
-    const response = await fetch(API_URL);
+    const response = await apiFetch('/labs/api/dishes');
     if (!response.ok) {
         throw new Error('Сервер ответил с ошибкой ' + response.status);
     }
