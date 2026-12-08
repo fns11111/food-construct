@@ -3,126 +3,108 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Собрать ланч | Food Construct</title>
+    <title>Собрать ланч | Бизнес-ланчи с доставкой</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../lab1/style.css?v=2">
-    <link rel="stylesheet" href="style.css?v=2">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="lunch.css">
 </head>
 <body>
-
     <header>
         <h1>Собрать ланч</h1>
         <nav>
-            <a href="../lab1/index.html">Главная</a>
+            <a href="index.html">Главная</a>
             <a href="lunch.html" class="active">Собрать ланч</a>
-            <a href="../lab1/index.html#contacts">Контакты</a>
+            <a href="#contacts">Контакты</a>
         </nav>
     </header>
 
-    <main class="menu-main"></main>
-
-    <section class="order-section">
-        <h2>Оформить заказ</h2>
-        <form action="https://httpbin.org/post" method="POST" class="order-form">
-            
-            <div class="form-block">
-                <h3>Ваш заказ</h3>
-                <div id="cart-items">
-                    <p class="cart-empty">Ничего не выбрано</p>
+    <main class="menu-main">
+        <section class="menu-section" id="section-soup">
+            <h2>Супы</h2>
+            <div class="dishes-grid" id="grid-soup">
+                <div class="dish-card" data-dish="gaspacho">
+                    <img src="https://images.unsplash.com/photo-1547592180-85f173990554?q=80&w=400&auto=format&fit=crop" alt="Гаспачо">
+                    <p class="dish-price">250 ₽</p>
+                    <p class="dish-name">Гаспачо</p>
+                    <p class="dish-weight">300 г</p>
+                    <button type="button">Добавить</button>
                 </div>
-                <div id="cart-total" style="display: none;">
-                    <p><strong>Стоимость заказа: <span id="total-price">0 ₽</span></strong></p>
+                <div class="dish-card" data-dish="borsch">
+                    <img src="https://images.unsplash.com/photo-1603105037880-880cd4edfb0d?q=80&w=400&auto=format&fit=crop" alt="Борщ с говядиной">
+                    <p class="dish-price">280 ₽</p>
+                    <p class="dish-name">Борщ с говядиной</p>
+                    <p class="dish-weight">300 г</p>
+                    <button type="button">Добавить</button>
                 </div>
-                
-                <input type="hidden" name="soup" id="input-soup">
-                <input type="hidden" name="main" id="input-main">
-                <input type="hidden" name="drink" id="input-drink">
-                <input type="hidden" name="salad" id="input-salad">
-                <input type="hidden" name="dessert" id="input-dessert">
-                
-                <div class="form-group" style="margin-top: 20px;">
-                    <label for="comment">Комментарий:</label>
-                    <textarea id="comment" name="comment" rows="3"></textarea>
-                </div>
-            </div>
-
-            <div class="form-block">
-                <h3>Данные получателя</h3>
-                <div class="form-group">
-                    <label for="name">Имя:</label>
-                    <input type="text" id="name" name="name" required>
-                </div>
-                <div class="form-group">
-                    <label for="email">Email:</label>
-                    <input type="email" id="email" name="email" required>
-                </div>
-                <div class="form-group checkbox-group">
-                    <input type="checkbox" id="subscribe" name="subscribe" checked>
-                    <label for="subscribe">Я согласен получать информацию о скидках и акциях</label>
-                </div>
-                <div class="form-group">
-                    <label for="phone">Телефон:</label>
-                    <input type="tel" id="phone" name="phone" required>
-                </div>
-                <div class="form-group">
-                    <label for="address">Адрес доставки:</label>
-                    <input type="text" id="address" name="address" required>
-                </div>
-                <fieldset class="form-group">
-                    <legend>Время доставки:</legend>
-                    <div class="radio-group">
-                        <input type="radio" id="asap" name="delivery_time_type" value="asap" required>
-                        <label for="asap">Как можно скорее</label>
-                    </div>
-                    <div class="radio-group">
-                        <input type="radio" id="exact" name="delivery_time_type" value="exact" required>
-                        <label for="exact">К точному времени</label>
-                    </div>
-                </fieldset>
-                <div class="form-group">
-                    <label for="time">Указать время:</label>
-                    <input type="time" id="time" name="time" min="07:00" max="23:00" step="300">
+                <div class="dish-card" data-dish="tom_yam">
+                    <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?q=80&w=400&auto=format&fit=crop" alt="Том Ям с креветками">
+                    <p class="dish-price">450 ₽</p>
+                    <p class="dish-name">Том Ям с креветками</p>
+                    <p class="dish-weight">350 г</p>
+                    <button type="button">Добавить</button>
                 </div>
             </div>
-
-            <div class="form-actions">
-                <button type="reset" class="btn-reset" onclick="resetCart()">Сбросить</button>
-                <button type="submit" class="btn-submit">Отправить</button>
+        </section>
+        <section class="menu-section" id="section-main">
+            <h2>Главные блюда</h2>
+            <div class="dishes-grid" id="grid-main">
+                <div class="dish-card" data-dish="carbonara">
+                    <img src="https://images.unsplash.com/photo-1626844131082-256783844137?q=80&w=400&auto=format&fit=crop" alt="Паста карбонара">
+                    <p class="dish-price">390 ₽</p>
+                    <p class="dish-name">Паста карбонара</p>
+                    <p class="dish-weight">280 г</p>
+                    <button type="button">Добавить</button>
+                </div>
+                <div class="dish-card" data-dish="plov">
+                    <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?q=80&w=400&auto=format&fit=crop" alt="Плов с бараниной">
+                    <p class="dish-price">350 ₽</p>
+                    <p class="dish-name">Плов с бараниной</p>
+                    <p class="dish-weight">350 г</p>
+                    <button type="button">Добавить</button>
+                </div>
+                <div class="dish-card" data-dish="salmon">
+                    <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?q=80&w=400&auto=format&fit=crop" alt="Лосось на гриле">
+                    <p class="dish-price">550 ₽</p>
+                    <p class="dish-name">Лосось на гриле</p>
+                    <p class="dish-weight">250 г</p>
+                    <button type="button">Добавить</button>
+                </div>
             </div>
-        </form>
-    </section>
+        </section>
+        <section class="menu-section" id="section-drink">
+            <h2>Напитки</h2>
+            <div class="dishes-grid" id="grid-drink">
+                <div class="dish-card" data-dish="tea">
+                    <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?q=80&w=400&auto=format&fit=crop" alt="Чай черный с чабрецом">
+                    <p class="dish-price">150 ₽</p>
+                    <p class="dish-name">Чай черный с чабрецом</p>
+                    <p class="dish-weight">400 мл</p>
+                    <button type="button">Добавить</button>
+                </div>
+                <div class="dish-card" data-dish="lemonade">
+                    <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?q=80&w=400&auto=format&fit=crop" alt="Домашний лимонад">
+                    <p class="dish-price">200 ₽</p>
+                    <p class="dish-name">Домашний лимонад</p>
+                    <p class="dish-weight">500 мл</p>
+                    <button type="button">Добавить</button>
+                </div>
+                <div class="dish-card" data-dish="orange_juice">
+                    <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?q=80&w=400&auto=format&fit=crop" alt="Апельсиновый сок">
+                    <p class="dish-price">170 ₽</p>
+                    <p class="dish-name">Апельсиновый сок</p>
+                    <p class="dish-weight">300 мл</p>
+                    <button type="button">Добавить</button>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <footer id="contacts">
         <p>Телефон: <a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
         <p>Email: <a href="mailto:order@lunch-delivery.ru">order@lunch-delivery.ru</a></p>
         <p>Адрес: г. Москва, ул. Пушкина, д. 10</p>
     </footer>
-
-     <script src="dishes.js"></script>
-    <script src="render.js"></script>
-    <script src="cart.js"></script>
-    <script src="combo.js"></script>
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            renderDishes();
-            updateCartUI();
-            renderCombos(); // Отрисовываем комбо
-        });
-        
-        // Обработчик отправки формы
-        document.querySelector('.order-form').addEventListener('submit', (e) => {
-            if (!validateCombo()) {
-                e.preventDefault(); // Останавливаем отправку, если комбо невалидно
-            }
-        });
-        
-        function resetCart() {
-            cart = { soup: null, main: null, drink: null, salad: null, dessert: null };
-            document.querySelectorAll('.dish-card').forEach(c => c.classList.remove('selected'));
-            updateCartUI();
-        }
-    </script>
 </body>
 </html>

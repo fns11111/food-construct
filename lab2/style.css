@@ -1,444 +1,208 @@
-
-/* ===== Сетка для блюд ===== */
-.menu-main {
-    max-width: none; /* Меню на всю ширину страницы */
-    width: 100%;
+/* ===== Универсальный селектор ===== */
+* {
     margin: 0;
-    padding: 0 40px;
-}
-
-.menu-section h2 {
-    text-align: left;
-    margin: 30px 0 20px;
-    color: tomato;
-}
-
-/* Сетка Grid для блюд: 3 колонки на всю ширину страницы */
-.dishes-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 30px;
-    padding: 20px 0;
-}
-
-/* Карточка блюда */
-.dish-card {
-    display: flex;
-    flex-direction: column;
-    padding: 30px 40px;
-    border-radius: 35px;
-    cursor: pointer;
-    background-color: #ffffff;
-    filter: drop-shadow(17px 19px 24px rgba(0, 0, 0, 0.13));
-    transition: border 0.2s ease, background-color 0.2s ease;
-    border: 2px solid transparent;
-    height: 100%;
-}
-
-.dish-card:hover {
-    border: 2px solid black;
-}
-
-.dish-card button {
-    background-color: #f1eee9;
-    padding: 10px 30px;
-    border-radius: 10px;
-    cursor: pointer;
-    border: none;
-    font-family: 'Montserrat', sans-serif;
-    font-weight: 600;
-    font-size: 16px;
-    margin-top: auto; /* Прижимает кнопку к низу */
-    transition: background-color 0.2s ease;
-    width: 100%;
-}
-
-/* Меняем цвет кнопки при наведении на карточку */
-.dish-card:hover button {
-    background-color: black;
-    color: white;
-}
-
-.dish-card img {
-    display: block;
-    width: 100%;
-    aspect-ratio: 4 / 3; /* Картинка тянется на всю ширину карточки без искажений */
-    height: auto;
-    border-radius: 35px;
-    margin-bottom: 15px;
-    object-fit: cover;
-}
-
-.dish-price {
-    font-size: 24px;
-    font-weight: 700;
-    margin: 10px 0 5px;
-}
-
-.dish-name {
-    font-size: 18px;
-    font-weight: 600;
-    margin-bottom: 10px;
-    flex-grow: 1; /* Растягивает текст */
-}
-
-.dish-weight {
-    color: #888888;
-    font-size: 14px;
-    margin-bottom: 15px;
-}
-
-/* ===== Стили для формы заказа ===== */
-.order-section {
-    max-width: none; /* Форма на всю ширину, по левому краю */
-    margin: 40px 0;
-    padding: 20px 40px;
-}
-
-.order-section h2 {
-    text-align: left;
-    margin-bottom: 30px;
-    color: tomato;
-}
-
-.order-form {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 30px;
-    background: #ffffff;
-    padding: 40px;
-    border-radius: 35px;
-    filter: drop-shadow(17px 19px 24px rgba(0, 0, 0, 0.13));
-}
-
-.form-block {
-    flex: 1 1 400px;
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-}
-
-.form-block h3 {
-    font-size: 22px;
-    margin-bottom: 10px;
-    color: #333;
-}
-
-.form-group {
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
-}
-
-.form-group label {
-    font-weight: 600;
-    font-size: 14px;
-    color: #444;
-}
-
-.form-group input[type="text"],
-.form-group input[type="email"],
-.form-group input[type="tel"],
-.form-group input[type="time"],
-.form-group select,
-.form-group textarea {
-    width: 100%;
-    padding: 10px 15px;
-    border: 1px solid #ccc;
-    border-radius: 10px;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 14px;
-    background-color: #f9f9f9;
+    padding: 0;
     box-sizing: border-box;
 }
 
-.form-group input:focus,
-.form-group select:focus,
-.form-group textarea:focus {
-    outline: none;
-    border-color: tomato;
-}
-
-.checkbox-group, .radio-group {
-    flex-direction: row;
-    align-items: center;
-    gap: 10px;
-}
-
-.checkbox-group label, .radio-group label {
+/* ===== Общие стили текста ===== */
+body {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
     font-weight: 400;
-    cursor: pointer;
-}
-
-fieldset.form-group {
-    border: 1px solid #ddd;
-    border-radius: 10px;
-    padding: 15px;
-}
-
-fieldset.form-group legend {
-    font-weight: 600;
-    font-size: 14px;
-    color: #444;
-    padding: 0 5px;
-}
-
-.form-actions {
+    color: #333333;
+    line-height: 1.6;
     display: flex;
-    justify-content: flex-end;
-    gap: 20px;
-    width: 100%;
-    margin-top: 20px;
-    border-top: 1px solid #eee;
-    padding-top: 20px;
+    flex-direction: column;
+    min-height: 100vh; /* футер прижат к низу окна */
 }
 
-.form-actions button {
-    padding: 12px 30px;
-    border-radius: 10px;
+/* ===== Шапка ===== */
+header {
+    background-color: tomato;
+    color: #ffffff;
+    padding: 20px 40px;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+/* ===== Навигация ===== */
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px 25px;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 10px 0;
+}
+
+nav a {
     font-family: 'Montserrat', sans-serif;
     font-size: 16px;
     font-weight: 600;
-    cursor: pointer;
-    border: none;
-    transition: background-color 0.2s ease;
+    color: #ffffff;
+    text-decoration: none;
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.2s ease;
 }
 
-.btn-reset {
-    background-color: #f1eee9;
-    color: #333;
+nav a:hover {
+    border-bottom-color: #ffffff;
 }
 
-.btn-reset:hover {
-    background-color: #e0ddd8;
+/* Активная ссылка меню */
+nav a.active {
+    font-weight: 800;
+    border-bottom-color: #ffffff;
 }
 
-.btn-submit {
-    background-color: black;
-    color: white;
-}
-
-.btn-submit:hover {
-    background-color: #333;
-}
-
-/* ===== Адаптивность ===== */
-@media (max-width: 800px) {
-    .dishes-grid { grid-template-columns: repeat(2, 1fr); }
-    .order-form { padding: 20px; }
-    .form-block { flex: 1 1 100%; }
-}
-
-@media (max-width: 600px) {
-    .menu-main { padding: 0 15px; }
-    .dishes-grid { grid-template-columns: 1fr; }
-    .order-section { padding: 20px 15px; }
-}
-/* ===== САМЫЙ ГЛАВНЫЙ ФИКС ===== */
-header nav a, 
-header nav a:link, 
-header nav a:visited, 
-header nav a:hover, 
-header nav a:active, 
-header nav a:focus,
-header nav a.active {
-    color: #ffffff !important; /* ВСЕГДА БЕЛЫЙ */
-    text-decoration: none !important;
-    background-color: transparent !important;
-    outline: none !important;
-}
-
-/* Чтобы выделить активную страницу - делаем подчеркивание */
-header nav a.active {
-    border-bottom: 2px solid #ffffff !important;
-    font-weight: 800 !important;
-}
-/* ===== Выделение выбранной карточки ===== */
-.dish-card.selected {
-    border: 2px solid tomato !important;
-    background-color: #fff3ed; 
-}
-
-/* ===== Стили для корзины в форме ===== */
-#cart-items {
-    margin-bottom: 20px;
-    padding-bottom: 20px;
-    border-bottom: 1px dashed #ccc;
-}
-
-.cart-empty {
-    color: #888;
-    font-style: italic;
-}
-
-.cart-item {
-    display: flex;
-    justify-content: space-between;
-    margin-bottom: 8px;
-    font-size: 14px;
-}
-
-.cart-item span:first-child {
-    font-weight: 600;
-    color: #555;
-}
-
-#cart-total {
-    font-size: 18px;
-    color: #333;
-    text-align: right;
-    margin-bottom: 10px;
-}
-/* ===== Стили для кнопок-фильтров ===== */
-.filters {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    justify-content: flex-start;
-    margin-bottom: 20px;
-}
-
-.filter-btn {
-    background-color: #f1eee9;
-    border: 1px solid #ddd;
-    padding: 8px 16px;
-    border-radius: 20px;
-    cursor: pointer;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 14px;
-    color: #444;
-    transition: all 0.2s ease;
-}
-
-.filter-btn:hover {
-    background-color: #e0ddd8;
-}
-
-.filter-btn.active {
-    background-color: tomato;
-    color: white;
-    border-color: tomato;
-}
-/* ===== Блок с комбо-ланчами ===== */
-.combos-section {
-    max-width: none; /* Комбо тоже на всю ширину */
-    margin: 40px 0;
+/* ===== Основное содержимое ===== */
+main {
+    flex: 1 0 auto; /* растягивает main, футер уходит вниз */
+    max-width: 1100px;
     padding: 20px 40px;
 }
 
-.combos-section h2 {
-    text-align: left;
-    margin-bottom: 30px;
+section {
+    margin-bottom: 40px;
+    padding: 20px 0;
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: 700;
     color: tomato;
+    margin-bottom: 15px;
 }
 
-.combos-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-}
-
-.combo-card {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    padding: 20px;
-    border-radius: 20px;
-    background: #fff;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-    justify-content: center;
-}
-
-.combo-item {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    width: 45%; /* Чтобы влезало по 2 в ряд */
-}
-
-.combo-item img {
-    width: 100%;
-    border-radius: 10px;
-    transition: transform 0.3s ease; /* Анимация */
-}
-
-.combo-item img:hover {
-    transform: translateY(-10px) scale(1.05); /* Поднимаем и увеличиваем */
-}
-
-.combo-item p {
-    margin-top: 5px;
-    font-size: 12px;
-    font-weight: 600;
-}
-
-.dessert-info {
-    text-align: center;
-    margin-top: 20px;
-    font-size: 14px; /* Шрифт меньше подписи на 2px */
-    color: #888;
-}
-
-/* ===== Уведомления ===== */
-.notification-overlay {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: rgba(0, 0, 0, 0.5); /* Затемнение фона */
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    z-index: 1000;
-}
-
-.notification-box {
-    background: #fff;
-    padding: 30px 50px;
-    border-radius: 15px;
-    text-align: center;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
-    animation: fadeIn 0.3s ease;
-}
-
-.notification-box p {
-    font-size: 18px;
-    font-weight: 600;
-    margin-bottom: 20px;
-    color: #333;
-}
-
-.notif-ok {
-    background: #333;
-    color: white;
-    border: none;
-    padding: 10px 30px;
-    border-radius: 10px;
+p {
     font-size: 16px;
+    color: #444444;
+    margin-bottom: 10px;
+}
+
+/* ===== Изображение «О компании» ===== */
+.about-image {
+    display: block;
+    width: 600px;
+    max-width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+/* ===== Список преимуществ ===== */
+.advantages ul {
+    list-style: none;
+}
+
+.advantages li {
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    background-color: #f4f4f4;
+    border-left: 4px solid tomato;
+    border-radius: 4px;
+}
+
+/* ===== Таблица ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th,
+td {
+    padding: 12px 15px;
+    border: 1px solid #dddddd;
+    text-align: left;
+    font-size: 15px;
+}
+
+th {
+    background-color: tomato;
+    color: #ffffff;
     font-weight: 600;
-    cursor: pointer;
-    transition: all 0.2s ease;
 }
 
-.notif-ok:hover {
-    background: #fff;
-    color: #333;
-    border: 1px solid #333;
+tbody tr:nth-child(even) {
+    background-color: #f7f7f7;
 }
 
-@keyframes fadeIn {
-    from { opacity: 0; transform: scale(0.9); }
-    to { opacity: 1; transform: scale(1); }
+/* ===== Футер ===== */
+footer {
+    background-color: black;
+    color: white;
+    padding: 25px 40px;
+    margin-top: 30px;
+    font-size: 15px;
 }
 
-/* Адаптив для комбо */
+footer p {
+    color: white;
+    margin-bottom: 8px;
+}
+
+footer a {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    color: tomato;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #ffffff;
+}
+
+/* ===== Адаптивность (лабораторная 2) ===== */
 @media (max-width: 800px) {
-    .combos-grid { grid-template-columns: repeat(2, 1fr); }
+    .about-image {
+        width: 500px;
+    }
+
+    nav {
+        justify-content: space-between; /* равные промежутки, без отступов по краям */
+    }
 }
 
 @media (max-width: 600px) {
-    .combos-grid { grid-template-columns: 1fr; }
-    .combo-item { width: 100%; }
+    header h1 {
+        text-align: center;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav a {
+        font-size: 20px; /* +4px */
+    }
+
+    .about-image {
+        width: 100%;
+        height: auto;
+    }
+
+    th,
+    td {
+        font-size: 13px; /* −2px */
+        padding: 8px;
+    }
+}
+
+@media (max-width: 400px) {
+    th,
+    td {
+        font-size: 11px; /* ещё −2px */
+        padding: 6px;
+    }
 }
