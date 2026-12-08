@@ -1,24 +1,25 @@
-/* Универсальный селектор */
+/* ===== Универсальный селектор ===== */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Общие стили для текста */
+/* ===== Общие стили текста ===== */
 body {
     font-family: 'Montserrat', sans-serif;
     font-size: 16px;
+    font-weight: 400;
     color: #333333;
     line-height: 1.6;
     display: flex;
     flex-direction: column;
-    min-height: 100vh; /* Прижимает футер к низу */
+    min-height: 100vh; /* футер прижат к низу окна */
 }
 
 /* ===== Шапка ===== */
 header {
-    background-color: #ff6b35;
+    background-color: tomato;
     color: #ffffff;
     padding: 20px 40px;
     margin-bottom: 20px;
@@ -28,68 +29,55 @@ header h1 {
     font-size: 28px;
     font-weight: 700;
     margin-bottom: 15px;
-    color: #ffffff;
 }
 
-/* ===== НАВИГАЦИЯ (ТОЛЬКО ОДИН БЛОК) ===== */
-header nav {
+/* ===== Навигация ===== */
+nav {
     display: flex;
-    flex-direction: row;
     flex-wrap: wrap;
-    gap: 25px;
+    gap: 15px 25px;
     align-items: center;
+    justify-content: flex-start;
     padding: 10px 0;
-    margin-top: 15px;
-    justify-content: flex-start; /* ВОТ ЭТА СТРОКА */
 }
 
-/* Все ссылки в меню */
-header nav a, 
-header nav a:link, 
-header nav a:visited {
-    color: #ffffff !important;
-    text-decoration: none;
+nav a {
+    font-family: 'Montserrat', sans-serif;
     font-size: 16px;
     font-weight: 600;
+    color: #ffffff;
+    text-decoration: none;
     padding-bottom: 5px;
     border-bottom: 2px solid transparent;
     transition: border-color 0.2s ease;
-    background-color: transparent !important;
-    outline: none !important;
 }
 
-/* При клике и наведении */
-header nav a:hover, 
-header nav a:active, 
-header nav a:focus {
-    color: #ffffff !important;
-    border-bottom: 2px solid #ffffff;
+nav a:hover {
+    border-bottom-color: #ffffff;
 }
 
-/* Активная ссылка */
-header nav a.active {
-    color: #ffffff !important;
-    border-bottom: 2px solid #ffffff;
+/* Активная ссылка меню */
+nav a.active {
     font-weight: 800;
+    border-bottom-color: #ffffff;
 }
 
 /* ===== Основное содержимое ===== */
 main {
-    padding: 20px 40px;
-    margin: 0; /* Контент прижат к левому краю, на одной линии с шапкой */
+    flex: 1 0 auto; /* растягивает main, футер уходит вниз */
     max-width: 1100px;
-    flex: 1 0 auto; /* Растягивает main */
+    padding: 20px 40px;
 }
 
 section {
     margin-bottom: 40px;
-    padding: 20px 0; /* Без отступа слева, чтобы текст шёл по одной линии с заголовком шапки */
+    padding: 20px 0;
 }
 
 h2 {
     font-size: 24px;
     font-weight: 700;
-    color: #ff6b35;
+    color: tomato;
     margin-bottom: 15px;
 }
 
@@ -99,30 +87,27 @@ p {
     margin-bottom: 10px;
 }
 
-/* ===== Изображение ===== */
+/* ===== Изображение «О компании» ===== */
 .about-image {
-    width: 100%;
-    max-width: 600px;
+    display: block;
+    width: 600px;
+    max-width: 100%;
     height: 320px;
     object-fit: cover;
     border-radius: 8px;
     margin: 15px 0;
-    display: block;
 }
 
 /* ===== Список преимуществ ===== */
 .advantages ul {
     list-style: none;
-    padding-left: 0;
 }
 
 .advantages li {
-    font-size: 16px;
-    color: #333333;
     padding: 10px 15px;
     margin-bottom: 10px;
-    background-color: #fff3ed;
-    border-left: 4px solid #ff6b35;
+    background-color: #f4f4f4;
+    border-left: 4px solid tomato;
     border-radius: 4px;
 }
 
@@ -133,7 +118,8 @@ table {
     margin-top: 15px;
 }
 
-th, td {
+th,
+td {
     padding: 12px 15px;
     border: 1px solid #dddddd;
     text-align: left;
@@ -141,17 +127,13 @@ th, td {
 }
 
 th {
-    background-color: #ff6b35;
+    background-color: tomato;
     color: #ffffff;
     font-weight: 600;
 }
 
 tbody tr:nth-child(even) {
-    background-color: #fff8f5;
-}
-
-tbody tr:hover {
-    background-color: #ffe6d9;
+    background-color: #f7f7f7;
 }
 
 /* ===== Футер ===== */
@@ -171,70 +153,11 @@ footer p {
 footer a {
     font-family: 'Montserrat', sans-serif;
     font-size: 15px;
-    color: #ff6b35;
+    color: tomato;
     text-decoration: none;
     transition: color 0.3s ease;
 }
 
 footer a:hover {
     color: #ffffff;
-}
-
-/* ===== Адаптивность ===== */
-@media (max-width: 800px) {
-    .about-image {
-        width: 500px;
-    }
-    header nav {
-        justify-content: flex-start;
-    }
-}
-
-@media (max-width: 600px) {
-    header h1 {
-        text-align: center;
-    }
-    header nav {
-        flex-direction: column;
-        align-items: center;
-        gap: 10px;
-    }
-    header nav a {
-        font-size: 20px;
-    }
-    h2 {
-        text-align: center;
-    }
-    .about-image {
-        width: 100%;
-        height: auto;
-    }
-    table {
-        font-size: 14px;
-    }
-}
-
-@media (max-width: 400px) {
-    table {
-        font-size: 12px;
-    }
-}
-/* ===== САМЫЙ ГЛАВНЫЙ ФИКС ===== */
-header nav a, 
-header nav a:link, 
-header nav a:visited, 
-header nav a:hover, 
-header nav a:active, 
-header nav a:focus,
-header nav a.active {
-    color: #ffffff !important; /* ВСЕГДА БЕЛЫЙ */
-    text-decoration: none !important;
-    background-color: transparent !important;
-    outline: none !important;
-}
-
-/* Чтобы выделить активную страницу - делаем подчеркивание */
-header nav a.active {
-    border-bottom: 2px solid #ffffff !important;
-    font-weight: 800 !important;
 }
