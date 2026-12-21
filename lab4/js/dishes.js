@@ -9,7 +9,7 @@ const dishes = [
         price: 250,
         category: 'soup',
         count: '300 г',
-        image: 'https://images.unsplash.com/photo-1547592180-85f173990554?q=80&w=400&auto=format&fit=crop'
+        image: '../images/gaspacho.jpg'
     },
     {
         keyword: 'borsch',
@@ -17,7 +17,7 @@ const dishes = [
         price: 280,
         category: 'soup',
         count: '300 г',
-        image: 'https://images.unsplash.com/photo-1603105037880-880cd4edfb0d?q=80&w=400&auto=format&fit=crop'
+        image: '../images/borsch.jpg'
     },
     {
         keyword: 'tom_yam',
@@ -25,7 +25,7 @@ const dishes = [
         price: 450,
         category: 'soup',
         count: '350 г',
-        image: 'https://images.unsplash.com/photo-1547592166-23ac45744acd?q=80&w=400&auto=format&fit=crop'
+        image: '../images/tom_yam.jpg'
     },
     {
         keyword: 'carbonara',
@@ -33,7 +33,7 @@ const dishes = [
         price: 390,
         category: 'main',
         count: '280 г',
-        image: 'https://images.unsplash.com/photo-1626844131082-256783844137?q=80&w=400&auto=format&fit=crop'
+        image: '../images/carbonara.jpg'
     },
     {
         keyword: 'plov',
@@ -41,7 +41,7 @@ const dishes = [
         price: 350,
         category: 'main',
         count: '350 г',
-        image: 'https://images.unsplash.com/photo-1512058564366-18510be2db19?q=80&w=400&auto=format&fit=crop'
+        image: '../images/plov.jpg'
     },
     {
         keyword: 'salmon',
@@ -49,7 +49,7 @@ const dishes = [
         price: 550,
         category: 'main',
         count: '250 г',
-        image: 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?q=80&w=400&auto=format&fit=crop'
+        image: '../images/salmon.jpg'
     },
     {
         keyword: 'tea',
@@ -57,7 +57,7 @@ const dishes = [
         price: 150,
         category: 'drink',
         count: '400 мл',
-        image: 'https://images.unsplash.com/photo-1544787219-7f47ccb76574?q=80&w=400&auto=format&fit=crop'
+        image: '../images/tea.jpg'
     },
     {
         keyword: 'lemonade',
@@ -65,7 +65,7 @@ const dishes = [
         price: 200,
         category: 'drink',
         count: '500 мл',
-        image: 'https://images.unsplash.com/photo-1556679343-c7306c1976bc?q=80&w=400&auto=format&fit=crop'
+        image: '../images/lemonade.jpg'
     },
     {
         keyword: 'orange_juice',
@@ -73,6 +73,6 @@ const dishes = [
         price: 170,
         category: 'drink',
         count: '300 мл',
-        image: 'https://images.unsplash.com/photo-1600271886742-f049cd451bba?q=80&w=400&auto=format&fit=crop'
+        image: '../images/orange_juice.jpg'
     }
 ];

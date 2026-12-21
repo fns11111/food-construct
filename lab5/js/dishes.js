@@ -10,7 +10,7 @@ const dishes = [
         category: 'soup',
         kind: 'meat',
         count: '300 г',
-        image: 'https://images.unsplash.com/photo-1603105037880-880cd4edfb0d?q=80&w=400&auto=format&fit=crop'
+        image: '../images/borsch.jpg'
     },
     {
         keyword: 'mushroom_soup',
@@ -19,7 +19,7 @@ const dishes = [
         category: 'soup',
         kind: 'veg',
         count: '250 г',
-        image: 'https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?q=80&w=400&auto=format&fit=crop'
+        image: '../images/mushroom_soup.jpg'
     },
     {
         keyword: 'tom_yam',
@@ -28,7 +28,7 @@ const dishes = [
         category: 'soup',
         kind: 'fish',
         count: '350 г',
-        image: 'https://images.unsplash.com/photo-1547592166-23ac45744acd?q=80&w=400&auto=format&fit=crop'
+        image: '../images/tom_yam.jpg'
     },
     {
         keyword: 'gaspacho',
@@ -37,7 +37,7 @@ const dishes = [
         category: 'soup',
         kind: 'veg',
         count: '300 г',
-        image: 'https://images.unsplash.com/photo-1547592180-85f173990554?q=80&w=400&auto=format&fit=crop'
+        image: '../images/gaspacho.jpg'
     },
     {
         keyword: 'ukha',
@@ -46,7 +46,7 @@ const dishes = [
         category: 'soup',
         kind: 'fish',
         count: '350 г',
-        image: 'https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?q=80&w=400&auto=format&fit=crop'
+        image: '../images/fish.jpg'
     },
     {
         keyword: 'solyanka',
@@ -55,7 +55,7 @@ const dishes = [
         category: 'soup',
         kind: 'meat',
         count: '350 г',
-        image: 'https://images.unsplash.com/photo-1604152135912-04a022e23696?q=80&w=400&auto=format&fit=crop'
+        image: '../images/solyanka.jpg'
     },
     {
         keyword: 'carbonara',
@@ -64,7 +64,7 @@ const dishes = [
         category: 'main',
         kind: 'meat',
         count: '280 г',
-        image: 'https://images.unsplash.com/photo-1626844131082-256783844137?q=80&w=400&auto=format&fit=crop'
+        image: '../images/carbonara.jpg'
     },
     {
         keyword: 'risotto',
@@ -73,7 +73,7 @@ const dishes = [
         category: 'main',
         kind: 'veg',
         count: '300 г',
-        image: 'https://images.unsplash.com/photo-1476124369491-e7addf5db371?q=80&w=400&auto=format&fit=crop'
+        image: '../images/risotto.jpg'
     },
     {
         keyword: 'plov',
@@ -82,7 +82,7 @@ const dishes = [
         category: 'main',
         kind: 'meat',
         count: '350 г',
-        image: 'https://images.unsplash.com/photo-1512058564366-18510be2db19?q=80&w=400&auto=format&fit=crop'
+        image: '../images/plov.jpg'
     },
     {
         keyword: 'salmon',
@@ -91,7 +91,7 @@ const dishes = [
         category: 'main',
         kind: 'fish',
         count: '250 г',
-        image: 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?q=80&w=400&auto=format&fit=crop'
+        image: '../images/salmon.jpg'
     },
     {
         keyword: 'cod',
@@ -100,7 +100,7 @@ const dishes = [
         category: 'main',
         kind: 'fish',
         count: '280 г',
-        image: 'https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?q=80&w=400&auto=format&fit=crop'
+        image: '../images/fish.jpg'
     },
     {
         keyword: 'vegan_bowl',
@@ -109,7 +109,7 @@ const dishes = [
         category: 'main',
         kind: 'veg',
         count: '300 г',
-        image: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=400&auto=format&fit=crop'
+        image: '../images/vegan_bowl.jpg'
     },
     {
         keyword: 'caesar',
@@ -118,7 +118,7 @@ const dishes = [
         category: 'salad',
         kind: 'meat',
         count: '200 г',
-        image: 'https://images.unsplash.com/photo-1550304943-4f24f54ddde9?q=80&w=400&auto=format&fit=crop'
+        image: '../images/caesar.jpg'
     },
     {
         keyword: 'greek_salad',
@@ -127,7 +127,7 @@ const dishes = [
         category: 'salad',
         kind: 'veg',
         count: '220 г',
-        image: 'https://images.unsplash.com/photo-1540420773420-3366772f4999?q=80&w=400&auto=format&fit=crop'
+        image: '../images/greek_salad.jpg'
     },
     {
         keyword: 'tuna_salad',
@@ -136,7 +136,7 @@ const dishes = [
         category: 'salad',
         kind: 'fish',
         count: '180 г',
-        image: 'https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?q=80&w=400&auto=format&fit=crop'
+        image: '../images/fish.jpg'
     },
     {
         keyword: 'feta_salad',
@@ -145,7 +145,7 @@ const dishes = [
         category: 'salad',
         kind: 'veg',
         count: '200 г',
-        image: 'https://images.unsplash.com/photo-1505253716362-afaea1d3d1af?q=80&w=400&auto=format&fit=crop'
+        image: '../images/feta_salad.jpg'
     },
     {
         keyword: 'bruschetta',
@@ -154,7 +154,7 @@ const dishes = [
         category: 'salad',
         kind: 'veg',
         count: '120 г',
-        image: 'https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?q=80&w=400&auto=format&fit=crop'
+        image: '../images/bruschetta.jpg'
     },
     {
         keyword: 'hummus_plate',
@@ -163,7 +163,7 @@ const dishes = [
         category: 'salad',
         kind: 'veg',
         count: '200 г',
-        image: 'https://images.unsplash.com/photo-1577906096429-f73c2c312435?q=80&w=400&auto=format&fit=crop'
+        image: '../images/hummus_plate.jpg'
     },
     {
         keyword: 'tea',
@@ -172,7 +172,7 @@ const dishes = [
         category: 'drink',
         kind: 'hot',
         count: '400 мл',
-        image: 'https://images.unsplash.com/photo-1544787219-7f47ccb76574?q=80&w=400&auto=format&fit=crop'
+        image: '../images/tea.jpg'
     },
     {
         keyword: 'cappuccino',
@@ -181,7 +181,7 @@ const dishes = [
         category: 'drink',
         kind: 'hot',
         count: '300 мл',
-        image: 'https://images.unsplash.com/photo-1610889556528-9a770e32642f?q=80&w=400&auto=format&fit=crop'
+        image: '../images/cappuccino.jpg'
     },
     {
         keyword: 'latte',
@@ -190,7 +190,7 @@ const dishes = [
         category: 'drink',
         kind: 'hot',
         count: '350 мл',
-        image: 'https://images.unsplash.com/photo-1572442388796-11668a67e53d?q=80&w=400&auto=format&fit=crop'
+        image: '../images/latte.jpg'
     },
     {
         keyword: 'lemonade',
@@ -199,7 +199,7 @@ const dishes = [
         category: 'drink',
         kind: 'cold',
         count: '500 мл',
-        image: 'https://images.unsplash.com/photo-1556679343-c7306c1976bc?q=80&w=400&auto=format&fit=crop'
+        image: '../images/lemonade.jpg'
     },
     {
         keyword: 'iced_tea',
@@ -208,7 +208,7 @@ const dishes = [
         category: 'drink',
         kind: 'cold',
         count: '400 мл',
-        image: 'https://images.unsplash.com/photo-1499638673689-79a0b5115d87?q=80&w=400&auto=format&fit=crop'
+        image: '../images/iced_tea.jpg'
     },
     {
         keyword: 'orange_juice',
@@ -217,7 +217,7 @@ const dishes = [
         category: 'drink',
         kind: 'cold',
         count: '300 мл',
-        image: 'https://images.unsplash.com/photo-1600271886742-f049cd451bba?q=80&w=400&auto=format&fit=crop'
+        image: '../images/orange_juice.jpg'
     },
     {
         keyword: 'tiramisu',
@@ -226,7 +226,7 @@ const dishes = [
         category: 'dessert',
         kind: 'medium',
         count: '150 г',
-        image: 'https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?q=80&w=400&auto=format&fit=crop'
+        image: '../images/tiramisu.jpg'
     },
     {
         keyword: 'cheesecake',
@@ -235,7 +235,7 @@ const dishes = [
         category: 'dessert',
         kind: 'medium',
         count: '120 г',
-        image: 'https://images.unsplash.com/photo-1533134242443-d4fd215305ad?q=80&w=400&auto=format&fit=crop'
+        image: '../images/cheesecake.jpg'
     },
     {
         keyword: 'eclair',
@@ -244,7 +244,7 @@ const dishes = [
         category: 'dessert',
         kind: 'small',
         count: '80 г',
-        image: 'https://images.unsplash.com/photo-1603532648955-039310d9ed75?q=80&w=400&auto=format&fit=crop'
+        image: '../images/eclair.jpg'
     },
     {
         keyword: 'macaron',
@@ -253,7 +253,7 @@ const dishes = [
         category: 'dessert',
         kind: 'small',
         count: '50 г',
-        image: 'https://images.unsplash.com/photo-1569864358642-9d1684040f43?q=80&w=400&auto=format&fit=crop'
+        image: '../images/macaron.jpg'
     },
     {
         keyword: 'brownie',
@@ -262,7 +262,7 @@ const dishes = [
         category: 'dessert',
         kind: 'small',
         count: '90 г',
-        image: 'https://images.unsplash.com/photo-1606313564200-e75d5e30476c?q=80&w=400&auto=format&fit=crop'
+        image: '../images/brownie.jpg'
     },
     {
         keyword: 'cake_slice',
@@ -271,6 +271,6 @@ const dishes = [
         category: 'dessert',
         kind: 'large',
         count: '200 г',
-        image: 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=400&auto=format&fit=crop'
+        image: '../images/cake_slice.jpg'
     }
 ];
